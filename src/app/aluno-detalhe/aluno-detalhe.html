@@ -1,0 +1,14 @@
+<h2>Detalhes do Aluno</h2>
+
+<p><strong>RA:</strong> {{ aluno?.ra }}</p>
+<p><strong>Nome:</strong> {{ aluno?.nome }}</p>
+<p><strong>Total de disciplinas:</strong> {{ aluno?.disciplinas?.length }}</p>
+
+<h3>Disciplinas</h3>
+<ul>
+  <li *ngFor="let d of aluno?.disciplinas">
+    {{ d.codigo }}
+  </li>
+</ul>
+
+<button (click)="voltar()">Voltar</button>

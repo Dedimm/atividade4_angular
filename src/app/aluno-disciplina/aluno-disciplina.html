@@ -1,0 +1,21 @@
+<h2>Disciplinas do Aluno</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Código</th>
+      <th>Nome</th>
+      <th>Professor</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let d of disciplinas">
+      <td>{{ d.codigo }}</td>
+      <td>{{ d.nome }}</td>
+      <td>{{ d.professor }}</td>
+
+    </tr>
+  </tbody>
+</table>
+
+<button (click)="voltar()">Voltar</button>

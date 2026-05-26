@@ -1,0 +1,17 @@
+<h2>Editar Aluno</h2>
+
+<div *ngIf="aluno">
+  <label>Nome:</label>
+  <input [(ngModel)]="aluno.nome" />
+
+  <h3>Disciplinas</h3>
+  <div *ngFor="let d of aluno.disciplinas">
+    <input [(ngModel)]="d.codigo" placeholder="Código" />
+    <input [(ngModel)]="d.nome" placeholder="Nome" />
+    <input [(ngModel)]="d.professor" placeholder="Professor" />
+  </div>
+
+  <br>
+  <button (click)="salvar()">Salvar</button>
+  <button (click)="voltar()">Cancelar</button>
+</div>
